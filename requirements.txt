@@ -2,7 +2,7 @@
 
 # Core Framework
 PyQt5==5.15.9
-requests==2.31.0
+requests==2.32.4
 # sqlite3  # Built-in Python module
 
 # Data Processing
@@ -16,14 +16,14 @@ beautifulsoup4==4.12.2
 lxml==4.9.3
 
 # Async Support
-aiohttp==3.8.5
+aiohttp==3.12.14
 aiofiles==23.1.0
 
 # Utilities
-urllib3==2.0.4
-certifi==2023.7.22
+urllib3==2.6.0
+certifi==2024.7.4
 chardet==5.1.0
-idna==3.4
+idna==3.7
 
 # Logging & Config
 python-dotenv==1.0.0
@@ -41,4 +41,4 @@ auto-py-to-exe==2.34.0
 # Additional utilities
 python-dateutil==2.8.2
 validators==0.20.0
-tqdm==4.65.0
+tqdm==4.66.3
